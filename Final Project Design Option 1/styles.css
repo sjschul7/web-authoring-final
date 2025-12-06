@@ -1,0 +1,290 @@
+
+:root{
+    --blue:#548d95;
+    --lt-blue:#76c1c3;
+    --brown:#ae7f21;
+    --orange:#f0ae44;
+    --green:#789342;
+    --lt-green:#afe491;
+    --off-white: #ececec;
+    --dk-gray: #222;
+
+    --font-family: 'Red Hat Display', Helvetica, sans-serif;
+    --title-font: 'Seymour One', Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--lt-blue); 
+    color: var(--text-color);
+    margin: 0; 
+    padding: 0;
+}
+
+
+.wrapper {
+    width: 1440px; 
+    margin: 0 auto;
+    background-color: transparent; 
+}
+
+
+header {
+    background-image: url('images/swiss-valley.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    min-height: 450px;
+    text-align: center;
+    padding: 0;
+}
+
+header h1 {
+    padding-top: 50px;
+    padding-bottom: 30px;
+    margin: 1rem;
+}
+
+header h1 a {
+    text-decoration: none;
+    color: var(--off-white);
+    font-family: var(--title-font);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Navigation background to show image through it */
+nav {
+    width: 50%;
+    margin: 0 auto;
+}
+
+
+nav ul {
+    list-style-type: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+    font-weight: bold;
+    background-color: var(--blue);
+    color: var(--off-white);
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--blue);
+    background-color: var(--off-white);
+}
+
+/* Intro Section */
+.intro {
+    max-width: 1280px; 
+    margin: 30px auto; 
+    padding: 0 20px;
+    text-align: center;
+}
+
+.intro h2 {
+    font-family: var(--title-font);
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    max-width: 1280px;
+    margin: 30px auto;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0 20px;
+}
+
+.content1,
+.content2 {
+    flex: 1 1 590px; 
+    background-color: var(--lt-green);
+    padding: 15px;
+}
+
+.content1 img,
+.content2 img {
+    width: 100%;
+    height: auto;
+}
+
+.content1 h3,
+.content2 h3 {
+    font-family: var(--title-font);
+    margin: 10px 0;
+}
+
+.content1 p,
+.content2 p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Contact */
+
+.contact-container {
+    max-width: 1200px; 
+    margin: 40px auto; 
+    padding: 0 20px;
+    display: flex; 
+    gap: 40px; 
+    align-items: flex-start; 
+}
+
+.contact-form { 
+    flex: 1 1 50%; 
+    padding: 20px;
+    background-color: var(--lt-blue);
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact-intro {
+    flex: 1 1 50%; 
+    text-align: left; 
+    margin: 0;
+}
+
+.contact-intro .contact-image {
+    width: 100%; 
+    height: auto;
+    display: block; 
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.contact-intro .required {
+    font-style: italic;
+    font-size: 0.95rem;
+    margin-top: 5px;
+    color: var(--dk-gray);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form .form,
+.contact-form fieldset {
+    margin-bottom: 15px;
+}
+
+.contact-form label,
+.contact-form legend {
+    margin: 10px 0 5px 0;
+    font-weight: bold;
+    display: block;
+    padding: 2px;
+    color: var(--dk-gray);
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid var(--brown);
+    border-radius: 3px;
+    font-family: var(--font-family);
+    outline: none;
+    width: 100%; 
+    box-sizing: border-box;
+    color: var(--blue);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 3px var(--orange);
+}
+
+.contact-form input:invalid:not(:focus),
+.contact-form textarea:invalid:not(:focus) {
+    border-color: var(--lt-green);
+}
+
+.contact-form .radio-group {
+    display: inline-block; 
+    margin-right: 20px;
+}
+
+.contact-form .radio-group label {
+    display: inline; 
+    font-weight: normal;
+}
+
+.contact-form button[type="submit"] {
+    margin-top: 15px;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    background-color: var(--blue);
+    color: var(--off-white);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button[type="submit"]:hover,
+.contact-form button[type="submit"]:focus {
+    background-color:var(--brown);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--green);
+    color: var(--off-white);
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 1200px) {
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .content1,
+    .content2 {
+        flex: 1 1 100%;
+        max-width: 590px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; 
+        gap: 20px;
+    }
+    .contact-intro {
+        text-align: center; 
+    }
+}

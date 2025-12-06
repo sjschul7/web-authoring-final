@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Mountain Oasis | Contact</title>
+        <meta name="author" content="Samantha Schultz">
+        <meta name="description" content="Contact page to give feedback/suggestions, and more.">
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+        <link href="styles.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="wrapper">
+            <header>
+                <h1><a href="index.html">Mountain Oasis</a></h1>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#">Accommodations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <main>
+                <div class="contact-container">
+
+                    <div class="contact-intro">
+                        <h2>Contact Us</h2>
+                        <p>
+                            Please reach out to us with any questions or concerns. We are happy to help you plan your dream vacation with us!
+                        </p>
+                        <p class="required">Required fields marked with a *</p>
+
+                        <img src="images/swiss-peak.jpg" alt="A towering, snow-capped Swiss mountain peak against a bright blue sky." width="350" height="455">
+                    </div>
+
+                    <div class="contact-form">
+                    
+                        <form action="https://wp.zybooks.com/form-viewer.php" method="POST">
+                        
+                            <div class="form">
+                                <label for="fullName">Full Name *</label>
+                               <input type="text" id="fullName" name="fullName" required>
+                            </div>
+
+                            <div class="form">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        
+                            <fieldset class="form">
+                                <legend>Preferred Contact Method *</legend>
+                                <div class="radio">
+                                    <input type="radio" id="contactEmail" name="contactMethod" value="email" required>
+                                    <label for="contactEmail">Email</label>
+                                </div>
+                                <div class="radio">
+                                    <input type="radio" id="contactPhone" name="contactMethod" value="phone" required>
+                                    <label for="contactPhone">Phone</label>
+                                </div>
+                            </fieldset>
+                        
+                            <div class="form">
+                                <label for="comments">Comments *</label>
+                                <textarea id="comments" name="comments" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit">Submit</button>
+
+                        </form>
+                    </div> 
+                </div>
+            </main>
+            <footer>
+                <p>Copyright &copy; 2025 - Mountain Oasis</p>
+                <p>This site is for educational purposes only</p>
+            </footer>
+        </div>
+    </body>
+</html>
